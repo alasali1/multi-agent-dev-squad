@@ -1,0 +1,27 @@
+# Secrets: never bake API keys into the image. Pass them at runtime instead.
+.env
+.env.*
+
+# Local environments, caches, and build artifacts
+.venv/
+**/__pycache__/
+**/*.py[oc]
+.pytest_cache/
+output/
+build/
+dist/
+*.egg-info
+
+# VCS, editor, and tool files
+.git/
+.gitignore
+.claude/
+.vscode/
+.idea/
+
+# Not needed in the image
+src.zip
+ai_prompt_log.md
+Dockerfile
+compose.yaml
+.dockerignore
